@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0007-reverse-integer](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0668-kth-smallest-number-in-multiplication-table) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0022-generate-parentheses](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0509-fibonacci-number) |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
