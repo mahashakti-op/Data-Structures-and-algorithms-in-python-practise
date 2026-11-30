@@ -1,12 +1,13 @@
 class Solution {
 public:
-    int fun(int n, vector<int>& dp) {
+    int fun(int n, unordered_map<int, int>& dp) {
+
         // Base cases
         if(n == 0 || n == 1)
             return n;
 
-        // Already calculated
-        if(dp[n] != -1)  //-1 is dp.end()
+        // Check if already calculated
+        if(dp.find(n) != dp.end())
             return dp[n];
 
         int a1 = fun(n - 1, dp);
@@ -14,13 +15,13 @@ public:
 
         int ans = a1 + a2;
 
-        dp[n] = ans;    //stored in hashmap
+        dp[n] = ans;
 
         return ans;
     }
 
     int fib(int n) {
-        vector<int> dp(n + 1, -1);
+        unordered_map<int, int> dp;
         return fun(n, dp);
     }
 };
