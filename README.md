@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0509-fibonacci-number](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0877-stone-game](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0877-stone-game) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1492-the-kth-factor-of-n](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/1492-the-kth-factor-of-n) |
 ## Number Theory
 |  |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0231-power-of-two](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0287-find-the-duplicate-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String Matching
 |  |
 | ------- |
