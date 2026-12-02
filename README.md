@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0069-sqrtx](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0231-power-of-two) |
+| [0412-fizz-buzz](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0877-stone-game](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0877-stone-game) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0383-ransom-note](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0412-fizz-buzz) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0844-backspace-string-compare) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0412-fizz-buzz) |
 | [0844-backspace-string-compare](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/mahashakti-op/Data-Structures-and-algorithms-in-python-practise/tree/master/1929-concatenation-of-array) |
 ## Divide and Conquer
